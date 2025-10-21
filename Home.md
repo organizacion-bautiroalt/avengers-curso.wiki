@@ -1,3 +1,3 @@
-Welcome to the avengers-curso wiki!
+# Welcome to the avengers-curso wiki!
 
 hola mundo
